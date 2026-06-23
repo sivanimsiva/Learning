@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>TO DO LIST</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #c2b1fd;
+        padding: 40px;
+        text-align: center;
+      }
+
+      input[type="text"] {
+        background-color: rgb(253, 165, 165);
+        padding: 5px;
+        width: 260px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: transform 0.3s ease, background-color 0.3s ease;
+      }
+
+      input:hover {
+        background-color: rgba(243, 78, 1, 0.938);
+        transform: scale(1.1); /* Grows slightly on hover */
+      }
+      
+      button {
+        padding: 10px 20px;
+        background-color: rgb(91, 165, 235);
+        color: white;
+        border: none;
+        border-radius: 9px;
+        cursor: pointer;
+        transition: transform 0.3s ease, background-color 0.3s ease;
+      }
+
+      button:hover {
+        background-color: rgb(5, 136, 243);
+        transform: scale(1.1); /* Grows slightly on hover */
+      }
+      ul {
+        list-style-type: none;
+        padding: 0;
+        max-width: 400px;
+        margin: 30px auto;
+      }
+
+      li {
+        background-color: rgb(244, 245, 184);
+        padding: 10px 40px 10px 40px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        position: relative;
+        text-align: left;
+        font-size: 16px;
+      }
+
+      .checkbox {
+        width: 20px;
+        height: 20px;
+        border: 2px solid #54c91f;
+        position: absolute;
+        left: 10px;
+        top: 12px;
+        border-radius: 4px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+        color: white;
+        background-color: rgb(243, 247, 243);
+        transition: background-color 0.2s;
+        cursor: pointer;
+        transition: transform 0.3s ease, background-color 0.3s ease;
+      }
+
+      .checkbox:hover {
+        background-color: rgb(178, 235, 179);
+        transform: scale(1.1); /* Grows slightly on hover */
+      }
+
+      .checkbox.checked {
+        background-color: #3fb41b;
+        color: rgb(81, 204, 24);
+      }
+
+      .checkbox.checked::after {
+        content: "✔";
+      }
+
+      .done {
+        text-decoration: line-through;
+        color: gray;
+      }
+
+      .remove-btn {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        background-color: red;
+        color: white;
+        border: none;
+        padding: 4px 8px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+
+      .remove-btn:hover {
+        background-color: darkred;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>TO DO LIST</h2>
+    <input type="text" id="taskInput" placeholder="Enter a task" />
+    <button onclick="addTask()">Add</button>
+
+    <ul id="taskList"></ul>
+
+    <script>
+      function addTask() {
+        const input = document.getElementById("taskInput");
+        const taskText = input.value.trim();
+        if (taskText === "") return;
+
+        const li = document.createElement("li");
+        li.textContent = taskText;
+
+        // Create checkbox
+        const checkbox = document.createElement("div");
+        checkbox.className = "checkbox";
+        checkbox.onclick = function (e) {
+          e.stopPropagation();
+          checkbox.classList.toggle("checked");
+          li.classList.toggle("done");
+        };
+
+        // Create remove button
+        const removeBtn = document.createElement("button");
+        removeBtn.textContent = "X";
+        removeBtn.className = "remove-btn";
+        removeBtn.onclick = function (e) {
+          e.stopPropagation();
+          li.remove();
+        };
+
+        // Insert checkbox at the beginning and remove button at the end
+        li.insertBefore(checkbox, li.firstChild);
+        li.appendChild(removeBtn);
+
+        document.getElementById("taskList").appendChild(li);
+        input.value = "";
+      }
+    </script>
+  </body>
+</html>

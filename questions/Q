@@ -1,0 +1,80 @@
+//1
+
+Frontend 
+
+(React) Questions:
+• What is the difference between functional and class components?
+• What are React Hooks? Explain useState and useEffect
+• What is a Higher Order Component (HOC)?
+• How does React Fiber work?
+• How do you optimize performance in React apps?
+🌐 JavaScript Questions:
+• Difference between var, let, and const
+• What is closure?
+• Explain promises and async/await
+• What is event bubbling and event preventDefault?
+Backend 
+
+(Node.js & Express):
+• What is middleware in Express.js?
+• How does the request-response cycle work?
+• What is REST API?
+• Difference between synchronous and asynchronous operations
+🗄️ Database (MongoDB):
+• What is MongoDB?
+• Difference between SQL and NoSQL
+• What is aggregation in MongoDB?
+• How do you design a schema?
+⚙️ Practical/Problem Tasks:
+• Build a simple counter app
+• Create a form with validation
+• Fetch and display API data
+• Implement a basic CRUD operation
+
+
+
+//2
+
+💛 JavaScript Fundamentals
+→ What is the difference between var, let, and const?
+→ Explain closures with a real-world example
+→ What is event delegation and why does it matter?
+→ How does the JavaScript event loop work?
+
+⚛️ React
+→ What is the difference between useEffect and useLayoutEffect?
+→ How do you optimize a React app for performance?
+→ Explain the concept of lifting state up
+→ What are controlled vs uncontrolled components?
+
+🟢 Node.js & Express
+→ What is middleware in Express.js?
+→ How does Node.js handle asynchronous operations?
+→ What is the difference between process.nextTick() and setImmediate()?
+
+🍃 MongoDB
+→ What is the difference between SQL and NoSQL?
+→ How do you handle relationships in MongoDB?
+→ When would you use aggregation pipelines?
+
+//3
+
+💡 Core Node.js Questions:
+What is Node.js and how does it work?
+Explain the Event Loop in Node.js
+Difference between synchronous and asynchronous programming
+What is Middleware in Express.js?
+
+⚙️ Advanced Concepts:
+6. Difference between process.nextTick() and setImmediate()
+7. How does Node.js handle concurrency?
+8. What is Clustering in Node.js?
+9. What are Worker Threads?
+10. How do you handle errors in Node.js applications?
+
+📦 Practical & Real-World:
+11. How do you manage packages using npm?
+12. What is a REST API and how do you create one?
+13. How do you secure a Node.js application?
+14. What is Rate Limiting?
+15. How do you optimize performance in backend applications?

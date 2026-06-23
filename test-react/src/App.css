@@ -1,0 +1,35 @@
+/* Full screen background */
+.App {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to top, #001, #003);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Floating ball style */
+.ball {
+  width: 50px;
+  height: 50px;
+  background-color: #ff6347;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0;
+  animation: floatUp 5s infinite ease-in-out;
+}
+
+/* Floating animation */
+@keyframes floatUp {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-300px);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

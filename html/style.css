@@ -1,0 +1,69 @@
+      body{
+         margin:0;
+         padding:0;
+      }
+      body{
+             background-color: rgb(241, 194, 227);
+             border: 20px solid black;
+             padding: 10px;
+            
+       }
+      h1{
+         font-family: Arial;
+         color:navy;
+         text-transform: uppercase;
+         padding: 10px 0px;
+      }
+      .subheading1{
+         font-family: Verdana;
+         color:red;
+         text-transform: capitalize;
+         padding: 5px 0px ;
+      }
+      p{
+        padding: 10px 0px;
+      }
+      .subheading2{
+         font-family:verdana;
+         color:black;
+         text-transform: capitalize;
+         background-color: grey;
+      }
+      h3{
+         font-family: Georgia;
+         color: purple;
+         text-transform: capitalize;
+         padding:10px 0px;
+      }
+      h4{
+         font-family: Tahoma;
+      }
+      #main-header {
+        background-color: rgb(58, 1, 1);
+      }
+      #main-header a {
+        color: white;
+      }
+      ul {
+        background-color: rgb(181, 181, 247);
+        width: 360px;
+      }
+      ul li {
+        color: red;
+      }
+      #skills {
+        background-color: lightblue;
+        width: 400px;
+      }
+      #hobbies {
+        background-color: lightgreen;
+        width: 400px;  
+      }
+      #skills  .skill-list h4 {
+        color:darkgreen;
+        }
+      #hobbies .hobby-list h4 {
+        color: blue;
+
+      }
+      
